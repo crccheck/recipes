@@ -32,6 +32,7 @@ Notes:
 * mix will approximately double in volume
 * yields 5 to 6 mini-loaves
 * The top will start browning very quickly around 20 minutes. Pull it out too quick, and the top won't get a nice crust. But pull it out too soon, and the bread will get dry.
+* 325 for 20 in convection then 350. pulled out at internal temp of 200-F and too dry?
 
 Tips:
 * Top with banana slices, or salt/sugar

@@ -7,7 +7,7 @@
   + 1 C whole milk
   - bring up to warm temp (don't let it boil)
   + add yolks (temper if you want, I don't)
-  - continue raising temperature until thick (coats back of spoon)
+  - continue raising temperature until thick (coats back of wooden spoon)
   - turn off stove
 
   + 1/2 C heavy cream (this also brings down the temperature. If overrun is

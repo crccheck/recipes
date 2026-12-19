@@ -11,11 +11,20 @@
 
 presoak the rice soak overnight
 
-  + 3:2 ratio water to sweet rice
+  + 4:3 ratio water to sweet rice, subtract liquid for mushroom water
+
+Seasoning
+- sugar to taste
+- soy to taste
+- dark soy (add at end, a little goes a long way)
+- sesame oil (add at end, a little goes a long way)
 
 Additions:
 
-  + sauteed garlic
+  + sautéed garlic
+  + minced garlic
+  + garlic cloves
+  + minced ginger
   + crisped sausage
   + peanuts soaked overnight
   + mushrooms
